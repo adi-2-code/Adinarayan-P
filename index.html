@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Adinarayan Portfolio</title>
+<style>
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f4f4f4;
+}
+header {
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 15px 0;
+}
+
+nav a {
+    margin: 0 10px;
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+/* General */
+section {
+    padding: 30px;
+    text-align: center;
+}
+
+h2 {
+    color: #2c3e50;
+}
+
+.btn {
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: #333;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+.btn:hover {
+    background-color: #555;
+}
+.container {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.card {
+    background: white;
+    padding: 15px;
+    width: 250px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+.contact a {
+    color: #3498db;
+    text-decoration: none;
+}
+
+.contact a:hover {
+    text-decoration: underline;
+}
+
+footer {
+    background: #333;
+    color: white;
+    text-align: center;
+    padding: 10px;
+}
+
+@media (max-width: 600px) {
+    .container {
+        flex-direction: column;
+        align-items: center;
+    }
+}
+</style>
+</head>
+<body>
+<header>
+    <h1>Adinarayan P</h1>
+    <p>Web Developer | Programmer | Linux Enthusiast</p>
+    <nav>
+        <a href="#about">ABOUT</a>
+        <a href="#skills">SKILLS</a>
+        <a href="#projects">PROJECTS</a>
+        <a href="#contact">CONTACT</a>
+    </nav>
+</header>
+<section id="about">
+    <h2>About Me</h2>
+    <p style="font-family: 'Courier New', Courier, monospace;">
+        Aspiring Developer currently pursuing Bachelor of Teachnology Degree in Computer Science and Design from
+        Vimal Jyothi Engineering College.Moderatly skilled in various programming languages including: C,Python,
+        Java and has also attained knowledge in Structureed Query Language and Markup language like HTML and stylesheet
+        language like css.Beside from the core subject I've also gained knowledge in Bash and Linux Enviornment. 
+    </p>
+</section>
+
+<section id="skills">
+    <h2>Skills</h2>
+    <div class="container">
+        <div class="card">HTML & CSS</div>
+        <div class="card">SQL</div>
+        <div class="card">Python</div>
+        <div class="card">C Programming</div>
+        <div class="card">Linux</div>
+    </div>
+</section>
+
+<section id="projects">
+    <h2>Projects</h2>
+    <div class="container">
+        <div class="card">
+            <h3>Conference Website</h3>
+            <p>Website built using HTML and CSS.</p>
+            <a href="http://127.0.0.1:5500/P-1/index.html" class="btn">View</a>
+        </div>
+        <div class="card">
+            <h3>Handyman Web App</h3>
+            <p>Uses HTML and HTML for a handyman caller app.</p>
+            <a href="#" class="btn">View</a>
+        </div>
+    </div>
+</section>
+<section id="contact">
+    <h2>Contact</h2>
+    <p class="contact">
+        Email: <a href="mailto:adinarayanp2020@gmail.com">adinarayanp2020@gmail.com</a><br>
+        LinkedIn: <a href="https://www.linkedin.com/in/adinarayan-p-9a6848327/?skipRedirect=true">https://www.linkedin.com/in/adinarayan-p-9a6848327/?skipRedirect=true</a><br>
+        GitHub: <a href="https://github.com/adi-2-code">https://github.com/adi-2-code</a>
+    </p>
+</section>
+<footer>
+    <p>© 2026 Adinarayan.All rights reserved</p>
+</footer>
+</body>
+</html>
